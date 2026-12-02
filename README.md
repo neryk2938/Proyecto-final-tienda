@@ -1,2 +1,0 @@
-# Proyecto-final-tienda
-FINAL
